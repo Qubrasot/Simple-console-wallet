@@ -1,0 +1,24 @@
+{
+  "files.associations": {
+    "bit": "cpp",
+    "charconv": "cpp",
+    "concepts": "cpp",
+    "cstdint": "cpp",
+    "cstdio": "cpp",
+    "format": "cpp",
+    "ios": "cpp",
+    "iostream": "cpp",
+    "istream": "cpp",
+    "iterator": "cpp",
+    "limits": "cpp",
+    "locale": "cpp",
+    "mutex": "cpp",
+    "ostream": "cpp",
+    "stdexcept": "cpp",
+    "streambuf": "cpp",
+    "xlocnum": "cpp",
+    "xstring": "cpp",
+    "vector": "cpp",
+    "iosfwd": "cpp"
+  }
+}
